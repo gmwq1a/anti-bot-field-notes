@@ -38,6 +38,7 @@
 | `samples/` | 44 | 真浏览器与协议样本：Kasada / DataDome / PX 的请求记录、脚本、截图、时间线，按日期分目录 |
 | `tools/` | 82 | 可复用零件：harness、解码器与生成器、指纹工具用法、出口池与 IP 信誉自查、通用小脚本 |
 | `wre/` | 1 | Kasada 目标清单：端点、输入、留存要求 |
+| `method/` | 1 | 站点条款与 robots 判读表（`08-robots-tos-gate.md`，原 swarm-playbook 的 `method/08`，讲开工前先过条款这道门） |
 
 几个入口：
 
